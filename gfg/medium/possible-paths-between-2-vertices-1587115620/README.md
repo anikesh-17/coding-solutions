@@ -11,7 +11,7 @@ _Description not available._
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T16:16:26.765Z  
+**Submitted:** 2026-11-30T16:15:39.839Z  
 
 ```cpp
 class Solution {
