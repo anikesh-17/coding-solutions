@@ -1,0 +1,16 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+	int t;
+	cin >> t;
+	while(t--){
+	    int a,b,c,x;
+	    cin>>a>>b>>c>>x;
+	    int max1 = max(a,b);
+	    int max2 = max(max1, c);
+	    cout << ((max1+max2 >= x) ? "Yes" : "No") << endl;
+	}
+
+}
