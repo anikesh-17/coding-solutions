@@ -71,7 +71,7 @@ In total, $6 + 2 + 3 = 11$ pairs change.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:40:15.477Z  
+**Submitted:** 2026-12-02T15:42:10.161Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -102,9 +102,9 @@ private:
     long long operationNeeded(int n, int x, int y, vector<int>& vecA, vector<int>& vecB){
         int left = min(vecB[x], vecB[y]);
         int right = max(vecB[x], vecB[y]);
-        long long ans = 1LL * vecA[x] * vecB[y];
+        long long ans = 1LL * vecA[x] * vecA[y];
         for(int i = 1; i<=n; i++){
-            if(i == x || i == y){
+            if(i != x && i != y && vecB[i] > left && vecB[i] < right){
                 ans += 1LL * (vecA[x] + vecA[y]) * vecA[i];
             }
         }
