@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:15:12.462Z  
+**Submitted:** 2026-12-02T15:15:25.434Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
