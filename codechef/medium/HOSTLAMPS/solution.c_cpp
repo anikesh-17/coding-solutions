@@ -16,16 +16,22 @@ private:
             cout << switchON(n) << endl;
         }
     }
-    int switchON(int k){
-        vector<bool> vec(k+1, false);
-        int i = 1;
-        while(i <= k){
-            vec[i] = !vec[i];
-            
+    int switchON(int n){
+        vector<bool> vec(n+1, false);
+        for(int i = 1; i <= n; i++){
+            for(int j = i; j<= n; j+=i){
+                vec[j] = !vec[j];
+            }
+            if(vec[i] && i+1 <= n){
+                vec[i+1] = !vec[i+1];
+            }
         }
-        for(int i = 1; i <= k; i++)
+        int ans = 0;
+        for(int i =1; i<=n; i++){
+            if(vec[i]) ans++;
+        }
+        return ans;
     }
-    
 };
 
 int main() {
