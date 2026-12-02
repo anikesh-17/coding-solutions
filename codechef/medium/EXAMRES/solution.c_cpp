@@ -1,0 +1,14 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+bool isPass(int a, int b, int c){
+    return ((a>=35 && b >= 35 && c>=35) && a+b+c >= 120 );
+}
+
+int main() {
+	// your code goes here
+	int a,b,c;
+	cin>>a>>b>>c;
+	cout << (isPass(a,b,c) ? "Pass" : "Fail") << endl;
+
+}
