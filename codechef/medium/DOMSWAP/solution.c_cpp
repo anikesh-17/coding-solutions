@@ -1,14 +1,44 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+class Anikesh{
+public:
+    Anikesh(){
+        output();
+    }
+private:
+    void output(){
+        int t;
+        cin>>t;
+        while(t--){
+            int n,x,y;
+            cin>>n>>x>>y;
+            vector<int> vecA(n+1), vecB(n+1);
+            for (int i = 1; i <= n; i++) {
+                cin>>vecA[i];
+            }
+            for (int i = 1; i <= n; i++) {
+                cin>>vecB[i];
+            }
+            cout << operationNeeded(n,x,y,vecA,vecB) << endl;
+        }
+    }
+    long long operationNeeded(int n, int x, int y, vector<int>& vecA, vector<int>& vecB){
+        int left = min(vecB[x], vecB[y]);
+        int right = max(vecB[x], vecB[y]);
+        long long ans = 1LL * vecA[x] * vecB[y];
+        for(int i = 1; i<=n; i++){
+            if(i == x || i == y){
+                ans += 1LL * (vecA[x] + vecA[y]) * vecA[i];
+            }
+        }
+        return ans;
+    }
+};
+
 int main() {
 	// your code goes here
-	int t;
-	cin >> t;
-	while(t--){
-	    int x,y;
-	    cin >> x >> y;
-	    cout << abs(x-y) << endl;
-	}
+	Anikesh obj;
+	return 0;
 
 }
