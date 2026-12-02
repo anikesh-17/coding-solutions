@@ -65,7 +65,7 @@ xxxxyyzzzz
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:15:25.434Z  
+**Submitted:** 2026-12-02T15:18:43.234Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -89,14 +89,14 @@ private:
         }
     }
     int operationNeeded(string s, int n){
-        int k = 3;
+        // int k = 3;
         if(n<3) return 0;
         int cnt = 0;
-        for(int i = 0; i<k-1; i++){
-            int j = i+1;
-            if(s[j] == s[j-1] && s[j] == s[j+1]){
-                s[j] = s[j]+2;
+        for(int i = 2; i<n; i++){
+            // int j = i+1;
+            if(s[i] == s[i-1] && s[i] == s[i-2]){
                 cnt++;
+                s[i] = '@';
             }
         }
         return cnt;
