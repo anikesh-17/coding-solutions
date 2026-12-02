@@ -1,0 +1,26 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Anikesh{
+public:
+    Anikesh(){
+        output();
+    }
+private:
+    void output(){
+        int t;
+        cin>>t;
+        while(t--){
+            int n;
+            vector<int> vec(n+1,0);
+            
+        }
+    }
+};
+
+int main() {
+	// your code goes here
+	Anikesh obj;
+	return 0;
+
+}
