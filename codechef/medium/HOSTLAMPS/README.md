@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:48:53.672Z  
+**Submitted:** 2026-12-02T14:57:49.432Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,10 +80,20 @@ private:
         cin>>t;
         while(t--){
             int n;
-            vector<int> vec(n+1,0);
-            
+            cin>>n;
+            cout << switchON(n) << endl;
         }
     }
+    int switchON(int k){
+        vector<bool> vec(k+1, false);
+        int i = 1;
+        while(i <= k){
+            vec[i] = !vec[i];
+            
+        }
+        for(int i = 1; i <= k; i++)
+    }
+    
 };
 
 int main() {
