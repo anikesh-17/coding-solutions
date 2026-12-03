@@ -1,0 +1,48 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+#define f(a,b) for(int i=a;i<b;i++)
+#define ll long long int
+#define pb(n) push_back(n)
+#define endl "\n"
+
+const ll mod = 1e9+7;
+
+int main()
+{
+    #ifndef ONLINE_JUDGE
+    freopen("input.txt", "r" ,stdin);
+    freopen("output.txt", "w" ,stdout);
+    #endif
+
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL); 
+    
+    int t;
+    cin>>t;
+    while(t--)
+    {
+      int a,b,c,d;
+      cin>>a>>b>>c>>d;
+      if(a==b)
+        {
+          cout<<"YES"<<endl;
+          continue;
+        }
+        else if(c==d)
+          {
+            cout<<"NO"<<endl;
+            continue;  
+          }
+          else
+        {
+          if(abs(a-b)%abs(c-d)==0)
+          {
+            cout<<"YES"<<endl;
+            continue;
+          }
+        }
+        cout<<"NO"<<endl;
+      }
+    return 0;
+}
