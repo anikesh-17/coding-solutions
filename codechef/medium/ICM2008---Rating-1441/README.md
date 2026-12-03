@@ -51,7 +51,7 @@ In the second test case, it is impossible to meet (fractional time is not allowe
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T16:48:39.905Z  
+**Submitted:** 2026-12-03T16:48:46.464Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
