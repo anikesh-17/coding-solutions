@@ -1,0 +1,13 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+	int x,p,m;
+	cin>>x>>p>>m;
+	int sum = x*p;
+	if(sum >= m) cout << "Yes\n";
+	else if(x>5 && (x-1) * p >= m) cout << "Yes\n";
+	else cout << "No\n";
+
+}
