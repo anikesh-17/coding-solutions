@@ -1,0 +1,10 @@
+int tournamentProfit(int Y) {
+    // write your code here 
+    Y = Y * 200;
+    if (Y == 5000)
+        return 0;
+    else if (Y > 5000)
+        return Y - 5000;
+    else
+        return -1;
+}
