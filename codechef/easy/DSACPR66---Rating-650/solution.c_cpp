@@ -1,0 +1,6 @@
+pair<int, int> findMinMax(int n, const vector<int>& arr) {
+//write your code here
+    int maxi = *std::max_element(arr.begin(), arr.end());
+    int mini = *std::min_element(arr.begin(), arr.end());
+    return {mini,maxi};
+}
