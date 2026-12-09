@@ -6,8 +6,8 @@ int main() {
 	
 	    int g,r,t;
 	    cin>>g>>r>>t;
-	   // if((t % (g+r)) < g) cout << "Green"  << endl;
-	    if(t-g != 0) cout << "Green"  << endl;
+	    if((t % (g+r)) < g) cout << "Green"  << endl;
+	   // if(t-g != 0) cout << "Green"  << endl;
 	   
 	    else cout << "Red" << endl;
 	
