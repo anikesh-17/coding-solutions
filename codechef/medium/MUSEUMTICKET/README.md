@@ -54,7 +54,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:54:04.291Z  
+**Submitted:** 2026-12-09T14:58:48.208Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,17 +80,22 @@ private:
         }
     }
     int costToBuyTickets(int n, vector<int>& vec){
-        int i = 0, j=1, cnt = 0;
-        while(i <n && j <n){
-            if(vec[i] < vec[j]){
-                cnt += vec[i];
-                j++;
-            }
-            else if(vec[i] > vec[j]){
-                cnt+= vec[i];
-                i++;
-            }
+        // int i = 0, j=1, cnt = 0;
+        // while(i <n && j <n){
+        //     if(vec[i] < vec[j]){
+        //         cnt += vec[i];
+        //         j++;
+        //     }
+        //     else if(vec[i] > vec[j]){
+        //         cnt+= vec[i];
+        //         i++;
+        //     }
             
+        // }
+        int mini = INT_MAX, cnt =0;
+        for(auto it : vec){
+            mini = min(mini, it);
+            cnt += mini;
         }
         return cnt;
     }
