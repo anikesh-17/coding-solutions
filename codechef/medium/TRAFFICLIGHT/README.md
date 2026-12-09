@@ -61,7 +61,7 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:41:23.704Z  
+**Submitted:** 2026-12-09T14:41:40.777Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -72,8 +72,8 @@ int main() {
 	
 	    int g,r,t;
 	    cin>>g>>r>>t;
-	   // if((t % (g+r)) < g) cout << "Green"  << endl;
-	    if(t-g != 0) cout << "Green"  << endl;
+	    if((t % (g+r)) < g) cout << "Green"  << endl;
+	   // if(t-g != 0) cout << "Green"  << endl;
 	   
 	    else cout << "Red" << endl;
 	
