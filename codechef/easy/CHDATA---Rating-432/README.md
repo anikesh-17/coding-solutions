@@ -80,22 +80,31 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T11:50:09.961Z  
+**Submitted:** 2026-12-11T11:50:32.354Z  
 
 ```c_cpp
+
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
-	int t;
-	cin >> t;
-	while(t--){
-	    int x,y;
-	    cin >> x >> y;
-	    cout << abs(x-y) << endl;
-	}
+    int F, C, G;
+    cin >> F >> C >> G;
 
+    int costA = F;
+    int costB = C * G;
+
+    if (costA < costB) {
+        cout << "A" << endl;
+    }
+    else if (costA > costB) {
+        cout << "B" << endl;
+    }
+    else {
+        cout << "EQUAL" << endl;
+    }
+
+    return 0;
 }
 
 ```
