@@ -1,0 +1,20 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+	int t;
+	cin >> t;
+	while(t--){
+	    int n;
+	    cin>>n;
+	    int total = 0;
+	    while(n != 0){
+	        int ld = n % 10;
+	        total += ld;
+	        n /= 10;
+	    }
+	    cout << ((total % 10 == 0) ? "Valid" : "Invalid") << endl;
+	}
+
+}
