@@ -10,6 +10,6 @@ public:
             }
             else return false;
         }
-        return true;
+        return i == n;
     }
 };
