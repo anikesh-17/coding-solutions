@@ -48,23 +48,29 @@ It is impossible to make s using a prefix of arr.
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8.1 MB  
-**Submitted:** 2026-12-19T14:03:09.248Z  
+**Memory:** 8.4 MB  
+**Submitted:** 2026-12-19T14:04:46.466Z  
 
 ```cpp
 class Solution {
 public:
     bool isPrefixString(string s, vector<string>& words) {
-        int i = 0, j = 0;
-        int n = s.size(), m = words.size();
-        while(i < n && j < m){
-            if(s.contains(words[j])){
+        int i = 0;
+        int n = s.size();
+
+        for (int j = 0; j < words.size(); j++) {
+
+            if (s.find(words[j], i) == i) {
                 i += words[j].size();
-                j++;
             }
-            else return false;
+            else {
+                return false;
+            }
+
+            if (i == n) return true;
         }
-        return i == n;
+
+        return false;
     }
 };
 ```
