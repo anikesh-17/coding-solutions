@@ -48,8 +48,8 @@ It is impossible to make s using a prefix of arr.
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8.3 MB  
-**Submitted:** 2026-12-19T14:02:51.578Z  
+**Memory:** 8.1 MB  
+**Submitted:** 2026-12-19T14:03:09.248Z  
 
 ```cpp
 class Solution {
@@ -64,7 +64,7 @@ public:
             }
             else return false;
         }
-        return true;
+        return i == n;
     }
 };
 ```
