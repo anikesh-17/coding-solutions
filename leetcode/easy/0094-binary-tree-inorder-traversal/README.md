@@ -4,55 +4,61 @@
 
 ## Problem
 
-Given the `root` of a binary tree, return  *the inorder traversal of its nodes' values*.
+Anduril
+Microsoft
+Bloomberg
+Google
+Amazon
+
+Given the `root` of a binary tree, return *the inorder traversal of its nodes' values*.
 
  
 
  **Example 1:** 
 
- **Input:**  root = [1,null,2,3]
+ **Input:** root = [1,null,2,3]
 
- **Output:**  [1,3,2]
+ **Output:** [1,3,2]
 
  **Explanation:** 
 
  **Example 2:** 
 
- **Input:**  root = [1,2,3,4,5,null,8,null,null,6,7,9]
+ **Input:** root = [1,2,3,4,5,null,8,null,null,6,7,9]
 
- **Output:**  [4,2,6,5,7,1,3,9,8]
+ **Output:** [4,2,6,5,7,1,3,9,8]
 
  **Explanation:** 
 
  **Example 3:** 
 
- **Input:**  root = []
+ **Input:** root = []
 
- **Output:**  []
+ **Output:** []
 
  **Example 4:** 
 
- **Input:**  root = [1]
+ **Input:** root = [1]
 
- **Output:**  [1]
+ **Output:** [1]
 
  
 
  **Constraints:** 
 
-- The number of nodes in the tree is in the range [0, 100].
-- -100 <= Node.val <= 100
+- The number of nodes in the tree is in the range `[0, 100]`.
+- `-100 <= Node.val <= 100`
 
  
 
- **Follow up:**  Recursive solution is trivial, could you do it iteratively?
+ **Follow up:** Recursive solution is trivial, could you do it iteratively?
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.7 MB (beats 96.37%)  
-**Submitted:** 2026-11-05T13:13:18.557Z  
+**Memory:** 10.6 MB (beats 91.58%)  
+**Submitted:** 2026-12-24T13:29:43.343Z  
 
 ```cpp
 /**
@@ -68,16 +74,16 @@ Given the `root` of a binary tree, return  *the inorder traversal of its nodes' 
  */
 class Solution {
 public:
+    void inorder(TreeNode* root, vector<int>& ans){
+        if(root == nullptr) return;
+        inorder(root->left, ans);
+        ans.push_back(root->val);
+        inorder(root->right, ans);
+    }
     vector<int> inorderTraversal(TreeNode* root) {
         vector<int> ans;
         inorder(root, ans);
         return ans;
-    }
-    void inorder(TreeNode* root, vector<int>& ans){
-        if(root == NULL) return;
-        inorder(root->left, ans);
-        ans.push_back(root->val);
-        inorder(root->right, ans);
     }
 };
 ```
