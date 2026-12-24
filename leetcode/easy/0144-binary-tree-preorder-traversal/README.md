@@ -4,55 +4,61 @@
 
 ## Problem
 
-Given the `root` of a binary tree, return  *the preorder traversal of its nodes' values*.
+Google
+Amazon
+Bloomberg
+Microsoft
+Meta
+
+Given the `root` of a binary tree, return *the preorder traversal of its nodes' values*.
 
  
 
  **Example 1:** 
 
- **Input:**  root = [1,null,2,3]
+ **Input:** root = [1,null,2,3]
 
- **Output:**  [1,2,3]
+ **Output:** [1,2,3]
 
  **Explanation:** 
 
  **Example 2:** 
 
- **Input:**  root = [1,2,3,4,5,null,8,null,null,6,7,9]
+ **Input:** root = [1,2,3,4,5,null,8,null,null,6,7,9]
 
- **Output:**  [1,2,4,5,6,7,3,8,9]
+ **Output:** [1,2,4,5,6,7,3,8,9]
 
  **Explanation:** 
 
  **Example 3:** 
 
- **Input:**  root = []
+ **Input:** root = []
 
- **Output:**  []
+ **Output:** []
 
  **Example 4:** 
 
- **Input:**  root = [1]
+ **Input:** root = [1]
 
- **Output:**  [1]
+ **Output:** [1]
 
  
 
  **Constraints:** 
 
-- The number of nodes in the tree is in the range [0, 100].
-- -100 <= Node.val <= 100
+- The number of nodes in the tree is in the range `[0, 100]`.
+- `-100 <= Node.val <= 100`
 
  
 
- **Follow up:**  Recursive solution is trivial, could you do it iteratively?
+ **Follow up:** Recursive solution is trivial, could you do it iteratively?
 
 ## Solution
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.7 MB (beats 94.22%)  
-**Submitted:** 2026-09-29T19:00:27.683Z  
+**Memory:** 10.7 MB (beats 83.78%)  
+**Submitted:** 2026-12-24T13:27:05.569Z  
 
 ```cpp
 /**
@@ -68,15 +74,15 @@ Given the `root` of a binary tree, return  *the preorder traversal of its nodes'
  */
 class Solution {
 public:
-    void preOrder(TreeNode* root, vector<int>& ans){
-        if(root == NULL) return;
+    void preorder(TreeNode* root, vector<int>& ans){
+        if(root==NULL) return;
         ans.push_back(root->val);
-        preOrder(root->left, ans);
-        preOrder(root->right, ans);
+        preorder(root->left, ans);
+        preorder(root->right, ans);
     }
     vector<int> preorderTraversal(TreeNode* root) {
         vector<int> ans;
-        preOrder(root, ans);
+        preorder(root, ans);
         return ans;
     }
 };
