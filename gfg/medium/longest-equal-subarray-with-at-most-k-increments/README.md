@@ -1,0 +1,62 @@
+# longest-equal-subarray-with-at-most-k-increments
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
+
+## Problem
+
+_Description not available._
+
+## Solution
+
+**Language:** C++  
+**Runtime:** 0.08 s  
+**Memory:** N/A  
+**Submitted:** 2026-12-24T13:12:17.587Z  
+
+```cpp
+class Solution {
+  public:
+    int longestEqualK(vector<int> &arr, int k) {
+      // code here
+      int n = arr.size();
+      int l = 0;
+      int r = 0;
+      deque<int> q = {arr[0]};
+      long long maxi = arr[0];
+      long long sum = arr[0];
+      long long ans = 0;
+
+      while (true) {
+
+        long long size = r - l + 1;
+        long long need = ((size * maxi) - sum);
+
+        if (need <= k) {
+          ans = max(ans, size);
+          r++;
+          if (r >= n)
+            break;
+
+          sum += arr[r];
+          while (!q.empty() && q.back() < arr[r])
+            q.pop_back();
+          q.push_back(arr[r]);
+          maxi = q.front();
+        } else {
+
+          sum -= arr[l];
+          if (arr[l] == q.front())
+            q.pop_front();
+          maxi = q.front();
+          l++;
+        }
+      }
+
+      return ans;
+    }
+};
+```
+
+---
+
+[View on GeeksforGeeks](https://practice.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1)
